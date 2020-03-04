@@ -11,4 +11,5 @@ To create a Matrix class that supports basic matrix operations with simple and e
 - [ ] Solving Linear Systems
 ### Implementation Details
 * RREF: Perform row operations to identify pivot columns...
-* Merge two matrices(not a direct functionality, but may be useful for some operations)
+* Merge: (two matrices): not a direct functionality, but may be useful for some operations
+* Inverse: do not consider left and right inverses for now. i.e. only square matrices have inverse.
