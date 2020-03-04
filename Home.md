@@ -1,8 +1,9 @@
 ## Goal
 To create a Matrix class that supports basic matrix operations with simple and efficient implementations.
 ## Functionality
-### Operations
+### Operations/Properties
 - [x] RREF(Reduced Row Echelon Form)
+- [ ] Determinant
 - [ ] Inverse
 - [ ] Transpose
 - [ ] Matrix Addition, Subtraction
